@@ -13,7 +13,7 @@ model.load_state_dict(torch.load("checkpoints/model_epoch_10.pth"))
 model.eval()
 
 # Choose one test image
-img_name = os.listdir("data/test/LR")[0]
+img_name = os.listdir("data/test/LR")[49]
 
 lr_path = os.path.join("data/test/LR", img_name)
 hr_path = os.path.join("data/test/HR", img_name)
